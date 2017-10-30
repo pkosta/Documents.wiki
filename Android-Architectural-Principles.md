@@ -8,32 +8,6 @@
 
 4. **Data models = User ID + User POJO Object**. User Id is the identifier for the user. It is best to pass this information into the fragment using the fragment arguments. If the Android OS destroys your process, this information will be preserved so the id is available the next time your app is restarted.
 
-5. In new architecture component, the data model is nothing but the new **ViewModel**. A **ViewModel **provides the data for a specific UI component, such as a fragment or activity, and handles the communication with the business part of data handling, such as calling other components to load the data or forwarding user modifications. The ViewModel does not know about the View and is not affected by configuration changes such as recreating an activity due to rotation.
+5. **Single Source of Truth**: It is common for different REST API endpoints to return the same data. For instance, if our backend had another endpoint that returns a list of friends, the same user object could come from two different API endpoints, maybe in different granularity. If the UserRepository were to return the response from the Webservice request as-is, our UIs could potentially show inconsistent data since the data might change on the server side between these requests. This is why in the UserRepository implementation, the web service callback just saves the data into the database. Then, changes to the database will trigger callbacks on active LiveData objects.
 
-public class UserProfileViewModel extends ViewModel {
-
-    private String userId;
-    private User user;
-
-    public void init(String userId) {
-        this.userId = userId;
-    }
-    public User getUser() {
-        return user;
-    }
-}
-
-6. Now, we have these three code modules (activity/fragment + view model + layout), how do we connect them? After all, when the ViewModel's user field is set, we need a way to inform the UI. This is where the LiveData class comes in.
-
-**LiveData is Lifecycle Aware** and therefore we dont need to explicitly stop observing the data.
-
-public class UserProfileViewModel extends ViewModel {
-    ...
-    private User user;
-    private LiveData<User> user;
-    public LiveData<User> getUser() {
-        return user;
-    }
-}
-
-7. We also didn't do anything special to handle configuration changes (for example, user rotating the screen). The ViewModel is automatically restored when the configuration changes, so as soon as the new fragment comes to life, it will receive the same instance of ViewModel and the callback will be called instantly with the current data. This is the reason why ViewModels should not reference Views directly; they can outlive the View's lifecycle.
+In this model, the database serves as the single source of truth, and other parts of the app access it via the repository. Regardless of whether you use a disk cache, we recommend that your repository designate a data source as the single source of truth to the rest of your app.
