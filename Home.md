@@ -12,3 +12,4 @@
 
 **JavaScript**
 1. Basics
+2. [JavaScript Hoisting](https://github.com/pkosta/Documents/wiki/JavaScript-Hoisting)
