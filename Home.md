@@ -1,12 +1,14 @@
 **Android**
-1. Architecture Diagram: [here](https://github.com/pkosta/Documents/wiki/Android-Application-Architecture)
-2. Architecture Principle: [here](https://github.com/pkosta/Documents/wiki/Android-Architectural-Principles)
-3. Interview Topics: [here](https://github.com/pkosta/Documents/wiki/Android-Interview-Questions---Concepts)
-4. New in 2017: [here](https://github.com/pkosta/Documents/wiki/Android-New-in-2017)
+1. [Architecture Diagram](https://github.com/pkosta/Documents/wiki/Android-Application-Architecture)
+2. [Architecture Principle](https://github.com/pkosta/Documents/wiki/Android-Architectural-Principles)
+3. [Interview Topics](https://github.com/pkosta/Documents/wiki/Android-Interview-Questions---Concepts)
+4. [New in 2017](https://github.com/pkosta/Documents/wiki/Android-New-in-2017)
 
 **Kotlin**
+1. 
 
 **Java Only**
+1. 
 
 **JavaScript**
-1. Basics: 
+1. Basics
