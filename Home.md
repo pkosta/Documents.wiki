@@ -3,6 +3,7 @@
 2. [Architecture Principle](https://github.com/pkosta/Documents/wiki/Android-Architectural-Principles)
 3. [Interview Topics](https://github.com/pkosta/Documents/wiki/Android-Interview-Questions---Concepts)
 4. [New in 2017](https://github.com/pkosta/Documents/wiki/Android-New-in-2017)
+5. [Android Architecture Component - Important](https://github.com/pkosta/Documents/wiki/Android-Architecture-Component)
 
 **Kotlin**
 1. 
