@@ -22,14 +22,15 @@ Best Practises: #bestpractice
 11. Create all services inside the service folder
 
 Handle Errors:
+
 12. We need to handle two types of error:
-	Un-Expected Error: 
+* Un-Expected Error: 
 			1. Server is offline
 			2. network is down
 			3. Unhandled exception
 	You can create ErrorHandler to handle the unexpected error.	
 
-	Expected Erros:
+* Expected Erros:
 			1. "Not Found" error (404)
 			2. "Bad Request" errors (400)	
 
