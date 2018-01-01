@@ -1,7 +1,7 @@
 29-Oct-2017
 1. Strong Core Java
 2. Java 8 language features
-3. Haspmap / Hashtable / ArrayList / LinkedList / Other Collections
+3. [Haspmap / Hashtable / ArrayList / LinkedList / Other Collections](https://github.com/pkosta/Documents/wiki/Haspmap---Hashtable---ArrayList---LinkedList---Other-Collections)
 4. Executor Frameworks
 5. Architectural Pattern / Design Pattern (MVP vs MVVM)
 6. Android Architecture Components (New in IO 2017)
