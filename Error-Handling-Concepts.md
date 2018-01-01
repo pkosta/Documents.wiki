@@ -2,17 +2,17 @@
 
 Normally in software development, we need to handle two type of errors:
 
-1. Unexpected Errors
+1. **Unexpected Errors**
 * Server is Offline
 * Network is down
 * Unhandled Exception
   We can create ErrorHandler (or use the built-in for Angular application) for unexpected errors.
 
-2. Expected Errors:
+2. **Expected Errors**
 * Not Found Error (404)
 * Bad Request error (400)
 
 #bestpractice:
- ==> Create the separate error class which contains the app specific errors AppError...For the specific error, we can create different error classes. Like NotFoundError extending from AppError
+1. Create the separate error class which contains the app specific errors AppError...For the specific error, we can create different error classes. Like NotFoundError extending from AppError
 	At the time of checking we can use instanceOf operator to check if it is object to derived NotFoundError or AppError
- ==> ErrorHandler --- Global Error Handler --- built-in class in angular. Error propagates automatically to this class when the error occurs.
+2. ErrorHandler --- Global Error Handler --- built-in class in angular. Error propagates automatically to this class when the error occurs.
