@@ -8,6 +8,7 @@
 5. Barriers
 6. Group --- to show or hide the number of elements simultaneously.
 7. Dimensions
+8. **Very Important: If you make top and bottom constraint to the same point...it will come out as a center constraint.**
 
 **Points to note:**
 1. As nesting increases ==> performance slow down.
