@@ -1,5 +1,5 @@
 **Programming Best Practice**
-1. [Error Handling (Angular or Android Same Concept)](https://github.com/pkosta/Documents/wiki/Android-Application-Architecture)
+1. [Error Handling (Angular or Android Same Concept)](https://github.com/pkosta/Documents/wiki/Error-Handling-Concepts)
 
 **Android**
 1. [Architecture Diagram](https://github.com/pkosta/Documents/wiki/Android-Application-Architecture)
