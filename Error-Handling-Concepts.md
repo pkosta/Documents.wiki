@@ -1,0 +1,1 @@
+![](https://github.com/pkosta/Documents/blob/master/error_handling_diagram.png)
