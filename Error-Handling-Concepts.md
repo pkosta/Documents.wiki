@@ -14,5 +14,5 @@ Normally in software development, we need to handle two type of errors:
 
 #bestpractice:
 1. Create the separate error class which contains the app specific errors AppError...For the specific error, we can create different error classes. Like NotFoundError extending from AppError
-	At the time of checking we can use instanceOf operator to check if it is object to derived NotFoundError or AppError
-2. ErrorHandler --- Global Error Handler --- built-in class in angular. Error propagates automatically to this class when the error occurs.
+	At the time of checking, we can use **instanceOf** operator to check if it is an object of derived NotFoundError or AppError
+2. Create ErrorHandler - especially for unexpected errors --- **Global Error Handler** --- built-in class angular. Error propagates automatically to this class when the error occurs.
