@@ -13,7 +13,7 @@
 7. [JS] ==> Adding element at the end --> push()
 	Adding element at the begining --> splice()
 
-8. patch vs put ==> patch is used to update the specific properties of the object...not all the object. Put --> need to send the complete object to update.
+8. patch vs put ==> patch is used to update the specific properties of the object...not all the properties of the object. Put --> need to send the complete object to update.
 
 Best Practises: #bestpractice
 
