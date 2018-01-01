@@ -21,3 +21,4 @@
 
 **Angular**
 1. [Http Concepts](https://github.com/pkosta/Documents/wiki/Angular-Http-Service-Concepts)
+2. [Observable vs Promise](https://github.com/pkosta/Documents/wiki/Observable-vs-Promise)
