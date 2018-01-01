@@ -27,7 +27,7 @@ Handle Errors:
 * Un-Expected Error: 
 			1. Server is offline
 			2. network is down
-			3. Unhandled exception
+			3. Unhandled exception.
 	You can create ErrorHandler to handle the unexpected error.	
 
 * Expected Erros:
@@ -49,12 +49,12 @@ Handle Errors:
 
 19. Service should handle all the HTTP logic and only domain objects should be passed to the components
 
-20. Updates --- optimistic vs pesimistic -- 
+20. Updates --- **optimistic vs pesimistic** -- 
 	Optimistic ==> first update the local and if error from the server then rollback.
 	Pessimistic ==> first call the server and check if success or failure. If success then updates the local otherwise no change.
 	Optimistic is good for user experience but comparatively harder to implement. And pessimistic is easy.
 
-21. Observable vs Promise: 	Observable are lazy. [Nothing happens until you subscribe to them]
+21. **Observable vs Promise**: 	Observable are lazy. [Nothing happens until you subscribe to them]
 				Promises are eager. [Even if you call then or not...it will execute]
 
 22. We have one operator of Rx/js "**toPromise**" which converts the observable to promise.
