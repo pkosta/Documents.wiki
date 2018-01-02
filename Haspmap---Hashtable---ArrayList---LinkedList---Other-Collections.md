@@ -15,8 +15,11 @@ ii. Set doesn’t maintain any order; still few of its classes sort the elements
 iii. Similar to Set Map also doesn’t store the elements in an order, however few of its classes do the same. For e.g. TreeMap sorts the map in the ascending order of keys and LinkedHashMap sorts the elements in the insertion order, the order in which the elements got added to the LinkedHashMap.
 
 Take Away:
-** TreeMap sorts the map in ascending order of keys.**
-** LinkedHashMap sorts the map in the insertion order.**
-** HashMap does not maintain the insertion order.**
+**TreeMap sorts the map in ascending order of keys.**
+**LinkedHashMap sorts the map in the insertion order.**
+**HashMap does not maintain the insertion order.**
 
-6. 
+6. **HashMap vs HashTable:**
+HashMap is non-synchronized. This means if it’s used in the multithread environment then more than one thread can access and process the HashMap simultaneously.
+
+Hashtable is synchronized. It ensures that no more than one thread can access the Hashtable at a given moment in time. The thread which works on Hashtable acquires a lock on it to make the other threads wait till its work gets completed.
