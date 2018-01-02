@@ -5,3 +5,18 @@
 3. LinkedList provides good performance for **add** and **remove** but bad for random access to the element.
 
 4. **Vector vs ArrayList:** Vector is similar with ArrayList, but it is synchronized. ArrayList is a better choice if your program is thread-safe.
+
+5. **List vs Set vs Map:** 
+* Duplicates: List allows duplicate values. Set does not allow duplicate values. Map does not allow duplicate keys but allows duplicate values.
+* Null: List allows any number of null values. Set can have only one null value. Map - single null key and allow any number of null values.
+* Order: 
+i. List and all of its implementation classes maintain the insertion order.
+ii. Set doesn’t maintain any order; still few of its classes sort the elements in an order such as LinkedHashSet maintains the elements in insertion order.
+iii. Similar to Set Map also doesn’t store the elements in an order, however few of its classes do the same. For e.g. TreeMap sorts the map in the ascending order of keys and LinkedHashMap sorts the elements in the insertion order, the order in which the elements got added to the LinkedHashMap.
+
+Take Away:
+** TreeMap sorts the map in ascending order of keys.**
+** LinkedHashMap sorts the map in the insertion order.**
+** HashMap does not maintain the insertion order.**
+
+6. 
