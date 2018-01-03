@@ -1,5 +1,5 @@
 29-Oct-2017
-1. Strong Core Java
+1. [Strong Core Java](https://github.com/pkosta/Documents/wiki/Core-Java-Concepts)
 2. Java 8 language features
 3. [Haspmap / Hashtable / ArrayList / LinkedList / Other Collections](https://github.com/pkosta/Documents/wiki/Haspmap---Hashtable---ArrayList---LinkedList---Other-Collections)
 4. Executor Frameworks
