@@ -20,6 +20,11 @@
 
 14. Method of an interface is abstract by-default.
 15. static and abstract can't be used together.
-16. Checked Exception  --- IO / SQL / Throwable
-    Uncheked Exception --- Arithmetic Exception
-17. 
+16. Checked Exception  --- IO / SQL / Throwable.
+    Unchecked Exception --- Arithmetic Exception.
+17. Throwable --- 1. Error 2. Exception --- 2.1 Checked 2.2 Unchecked
+17. String -- immutable. -- string literal -- string pool / constant pool. 
+18. String s = new String("Welcome"); ==> Create 2 Objects 1. Constant Pool 2. Heap
+19. **StringBuffer vs StringBuilder:** StringBuffer - synchronized and StringBuilder - not synchronized
+20. **Daemon Thread:** Garbage Collector Thread
+21. String s1="Welcome"; String s2="Welcome"; String s3="Welcome";; will create only one "Welcome" in the string pool.
