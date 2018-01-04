@@ -19,6 +19,7 @@
 1. Basics
 2. [JavaScript Hoisting](https://github.com/pkosta/Documents/wiki/JavaScript-Hoisting)
 3. [var vs let](https://github.com/pkosta/Documents/wiki/var-vs-let)
+4. [Event Loop](https://github.com/pkosta/Documents/wiki/JavaScript-Event-Loop-Concept)
 
 **Angular**
 1. [Http Concepts](https://github.com/pkosta/Documents/wiki/Angular-Http-Service-Concepts)
