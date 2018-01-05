@@ -1,5 +1,12 @@
 **Google I/O 2017**
 1. Android Architecture Components -- LifecycleOwner, LiveData, Room, and Repository
+2. Android Profiler --- Android Studio 3.0 ---
+* CPU Profiler
+* Memory Profiler
+* Network Profiler
+
+3. APK Debugger/Debugging
+4. APK Analyzer --- Analyze the APK for version and changes since the last build.
 
 **GDD - Europe 2017**
 1. 
