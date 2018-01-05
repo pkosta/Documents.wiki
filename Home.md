@@ -15,7 +15,7 @@
 **Java Only**
 1. 
 
-** MEAN Stack Developer **
+**MEAN Stack Developer**
 1. Html5
 2. Css3
 3. Javascript **
