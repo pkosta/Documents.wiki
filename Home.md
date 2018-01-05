@@ -32,7 +32,7 @@
 4. [Event Loop](https://github.com/pkosta/Documents/wiki/JavaScript-Event-Loop-Concept)
 5. Functional / block scope
 6. Anonymous function
-7. Closure
+7. [Closure](https://github.com/pkosta/Documents/wiki/Java-Script-Closure)
 8. IIFE's
 9. Interview Questions
 10. [Coding Interviews - Event Delegation, Closure with loop, and Debouncing.](https://medium.freecodecamp.org/3-questions-to-watch-out-for-in-a-javascript-interview-725012834ccb)
