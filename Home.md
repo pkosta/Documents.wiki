@@ -35,6 +35,7 @@
 7. Closure
 8. IIFE's
 9. Interview Questions
+10. Coding Interviews
 
 **Angular**
 1. [Http Concepts](https://github.com/pkosta/Documents/wiki/Angular-Http-Service-Concepts)
