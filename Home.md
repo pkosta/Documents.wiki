@@ -36,7 +36,8 @@
 8. IIFE's
 9. Interview Questions
 10. [Coding Interviews - Event Delegation, Closure with loop, and Debouncing.](https://medium.freecodecamp.org/3-questions-to-watch-out-for-in-a-javascript-interview-725012834ccb)
-11. Prototype concept
+11. [JavaScript Output Questions](https://gist.github.com/pkosta/e61f20c1f816e5a8d74f6b40a283d042)
+12. Prototype concept
 
 **Angular**
 1. [Http Concepts](https://github.com/pkosta/Documents/wiki/Angular-Http-Service-Concepts)
