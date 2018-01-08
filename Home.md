@@ -13,7 +13,7 @@
 1. 
 
 **Java Only**
-1. 
+1. [Java Output Questions](https://gist.github.com/pkosta/19747fab085e4f090371c6a148f00697)
 
 **MEAN Stack Developer**
 1. Html5
