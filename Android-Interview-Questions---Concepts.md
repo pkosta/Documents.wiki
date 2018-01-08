@@ -3,7 +3,7 @@
 2. Java 8 language features
 3. [Haspmap / Hashtable / ArrayList / LinkedList / Other Collections](https://github.com/pkosta/Documents/wiki/Haspmap---Hashtable---ArrayList---LinkedList---Other-Collections)
 4. Executor Frameworks
-5. Architectural Pattern / Design Pattern (MVP vs MVVM)
+5. [Architectural Pattern / Design Pattern (MVP vs MVVM) ](https://github.com/pkosta/Documents/wiki/MVP-vs-MVVM)
 6. Android Architecture Components (New in IO 2017)
 7. Android Frameworks
 8. Application of custom fonts -- Old + New concepts added in the Android Studio 3.0
