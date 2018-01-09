@@ -13,8 +13,6 @@ Normally in software development, we need to handle two type of errors:
 * Bad Request error (400)
 * Not Authenticated (401)
 * Forbidden - (one of the cases is un-authorized) (403)
-* Internal Server Error (500)
-* Service Un-Available (503)
 
 ** Status codes fall into classes: informational (1xx), success (2xx), redirection (3xx), client errors (4xx), server errors (5xx). 
 
