@@ -13,3 +13,5 @@
 In this model, the database serves as the single source of truth, and other parts of the app access it via the repository. Regardless of whether you use a disk cache, we recommend that your repository designate a data source as the single source of truth to the rest of your app.
 
 6. **DRY - Dont Repeat Yourself** - This is the principle that must be implemented while writing the code. It states - please do not repeat the code instead of writing it in the commonplace and use from the multiple places.
+
+7. **Treat Errors as the first class citizen** - Don't postpone handling errors...handle them straight away,
