@@ -11,7 +11,13 @@
 7. [SimpleDateFormat - setTimeZone()](https://medium.com/@kosta.palash/converting-date-time-considering-time-zone-android-b389ff9d5c49)
 
 **Kotlin**
-1. 
+1. data class
+2. extension functions
+3. kotlinx
+4. var vs val
+5. kotlin supports 'Higher Order Function'
+6. lambda expression to reduce the boiler plate code
+7. ? vs !!
 
 **Java Only**
 1. [Java Output Questions](https://gist.github.com/pkosta/19747fab085e4f090371c6a148f00697)
