@@ -10,6 +10,7 @@
 6. [Android Architecture Component - Important](https://github.com/pkosta/Documents/wiki/Android-Architecture-Component)
 7. [Android Constraint Layout](https://github.com/pkosta/Documents/wiki/Android-Constraint-Layout)
 8. [SimpleDateFormat - setTimeZone()](https://medium.com/@kosta.palash/converting-date-time-considering-time-zone-android-b389ff9d5c49)
+9. [Android Security Points](https://github.com/pkosta/Documents/wiki/Android-Security-Important-Points)
 
 **Kotlin**
 1. data class
