@@ -12,3 +12,8 @@ https://developer.android.com/topic/security/best-practices
 * Use SharedPreferences in private mode
 * AES - symmetric algo - Advanced Encryption Standard -- 256 and 128
 * RSA - asymmetric -- Rivest, Adi and Shamir -- public and private keys
+
+Q- How would you ensure security over http connection when security is major concern?
+Ans - If your app communicates with a web server that has a certificate issued by a well-known, trusted CA, the HTTPS request is very simple and safe
+If your app uses new or custom CAs, you need to config the app and create trust manager using SSL... custom SSL certificate. 
+..SSL provides a 256/512 bit encryption in which digital certificate is set as private and a key is set up to match it up. 
